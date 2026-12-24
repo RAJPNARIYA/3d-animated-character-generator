@@ -1,0 +1,107 @@
+{
+ "extends": "horse",
+ "height_m": 1.4,
+ "clip_sets": [
+  "hoofed"
+ ],
+ "signature": [
+  "Walk",
+  "Trot",
+  "Graze",
+  "TailSwish"
+ ],
+ "pattern": "patches",
+ "horns": true,
+ "colors": {
+  "base": "#F6F1E8",
+  "dark": "#3A3034",
+  "light": "#FFFFFF",
+  "mane": "#3A3034",
+  "nose": "#E79C98",
+  "horn": "#DCCBA6"
+ },
+ "shape": {
+  "leg": 0.46,
+  "length": 0.95,
+  "chest_w": 0.255,
+  "chest_h": 0.275,
+  "belly": 1.02,
+  "tuck": -0.04,
+  "neck_len": 0.34,
+  "neck_angle": 34,
+  "neck_r": [
+   0.175,
+   0.135
+  ],
+  "head": 0.265,
+  "mane": "none",
+  "muzzle": {
+   "len": 0.95,
+   "drop": 34,
+   "r0": 0.62,
+   "r1": 0.56,
+   "low": 0.2,
+   "line": -0.3,
+   "corner": 0.35
+  },
+  "ear": {
+   "type": "flop",
+   "at": [
+    0.62,
+    0.12,
+    0.34
+   ],
+   "dir": [
+    0.55,
+    0.05,
+    0.04
+   ],
+   "drop": [
+    0.22,
+    0,
+    -0.16
+   ],
+   "size": 0.75,
+   "w": 0.24
+  },
+  "tail": {
+   "type": "tuft",
+   "len": 0.6,
+   "angle": -80,
+   "curl": -8,
+   "r": 0.024,
+   "tuft": 1.1
+  }
+ },
+ "breeds": {
+  "holstein": {},
+  "jersey": {
+   "pattern": "belly",
+   "colors": {
+    "base": "#B98455",
+    "light": "#F2E3CB",
+    "dark": "#5A3B2A",
+    "mane": "#5A3B2A",
+    "nose": "#4A3936"
+   }
+  },
+  "highland": {
+   "pattern": "solid",
+   "colors": {
+    "base": "#B5682F",
+    "dark": "#8E4C1E",
+    "mane": "#A85B26",
+    "light": "#D9A06A"
+   }
+  },
+  "gir": {
+   "pattern": "solid",
+   "colors": {
+    "base": "#A5523A",
+    "light": "#D9A98A",
+    "dark": "#6B2F22",
+    "mane": "#4A2018"
+   }
+  }
+ }
+}

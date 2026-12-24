@@ -1,0 +1,7 @@
+{
+  "kind": "animal",
+  "name": "Bruno",
+  "species": "dog",
+  "breed": "german shepherd",
+  "animations": "complete"
+}

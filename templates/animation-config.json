@@ -1,0 +1,34 @@
+{
+  "_about": "Put one of these forms in the \"animations\" field of a character",
+  "by_package": {
+    "package": "advanced",
+    "add": [
+      "Namaste"
+    ],
+    "remove": [
+      "Sad"
+    ]
+  },
+  "by_number": {
+    "package": 7
+  },
+  "custom": {
+    "clips": [
+      "Idle",
+      "Walk",
+      "Wave",
+      "Talk"
+    ]
+  },
+  "static": {
+    "package": "static"
+  },
+  "packages": {
+    "static": 0,
+    "basic": 5,
+    "standard": 10,
+    "advanced": 20,
+    "professional": 30,
+    "complete": "all"
+  }
+}

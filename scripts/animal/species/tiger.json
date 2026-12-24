@@ -1,0 +1,38 @@
+{
+ "extends": "lion",
+ "clip_sets": [
+  "tiger",
+  "bigcat",
+  "pawed"
+ ],
+ "pattern": "tiger",
+ "colors": {
+  "base": "#EE8A2E",
+  "light": "#FFF8EC",
+  "dark": "#251C20",
+  "eyes": "#D9A92E",
+  "nose": "#D07A72"
+ },
+ "shape": {
+  "length": 0.96,
+  "mane": "none",
+  "tail": {
+   "type": "thin",
+   "len": 0.8,
+   "angle": -30,
+   "curl": 62,
+   "r": 0.04
+  }
+ },
+ "breeds": {
+  "bengal": {},
+  "white": {
+   "colors": {
+    "base": "#F4F2EE",
+    "light": "#FFFFFF",
+    "dark": "#3A3A42",
+    "eyes": "#63AEE0"
+   }
+  }
+ }
+}

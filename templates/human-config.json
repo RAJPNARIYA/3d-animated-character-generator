@@ -1,0 +1,45 @@
+{
+  "kind": "human",
+  "name": "Aarav",
+  "gender": "male",
+  "age": 21,
+  "role": "college_student",
+  "height_cm": null,
+  "body_type": "average",
+  "skin_tone": "wheatish",
+  "face": {
+    "shape": "oval",
+    "nose": "medium",
+    "ears": "medium",
+    "eye_size": "medium",
+    "brows": "medium",
+    "mouth": "medium"
+  },
+  "eye_color": "dark_brown",
+  "hair": {
+    "style": "short_wavy",
+    "color": "black"
+  },
+  "beard": "none",
+  "outfit": {
+    "top": "hoodie",
+    "bottom": "jeans",
+    "shoes": "sneakers",
+    "accessories": [
+      "backpack",
+      "id_card"
+    ],
+    "pattern": "plain"
+  },
+  "colors": {
+    "top": "#F7B12F"
+  },
+  "personality": "cheerful",
+  "environment": "campus",
+  "reference_images": [],
+  "animations": {
+    "package": "standard",
+    "add": [],
+    "remove": []
+  }
+}

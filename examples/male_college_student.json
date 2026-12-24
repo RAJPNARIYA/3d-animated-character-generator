@@ -1,0 +1,10 @@
+{
+  "kind": "human",
+  "name": "Aarav",
+  "gender": "male",
+  "age": 21,
+  "role": "college student",
+  "animations": {
+    "package": "complete"
+  }
+}

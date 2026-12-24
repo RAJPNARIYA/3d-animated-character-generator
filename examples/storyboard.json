@@ -1,0 +1,87 @@
+{
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "environment": "campus",
+  "shots": [
+    {
+      "actors": [
+        {
+          "character": "characters/aarav-f135e6",
+          "at": [
+            -1.6,
+            0.4
+          ],
+          "facing": 90,
+          "do": [
+            {
+              "clip": "Walk",
+              "to": [
+                -0.6,
+                0.0
+              ]
+            },
+            {
+              "clip": "Wave",
+              "facing": 45
+            }
+          ]
+        },
+        {
+          "character": "characters/bruno-06b254",
+          "at": [
+            1.0,
+            0.2
+          ],
+          "facing": -70,
+          "do": [
+            {
+              "clip": "Bark"
+            },
+            {
+              "clip": "Sit"
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "shot": "full",
+        "angle": 10
+      },
+      "duration": 4,
+      "subtitles": [
+        {
+          "at": 1.7,
+          "for": 2.2,
+          "text": "Hi! This is my friend Bruno."
+        }
+      ]
+    },
+    {
+      "environment": "grassland",
+      "actors": [
+        {
+          "character": "characters/meera-ba6d17",
+          "at": [
+            0,
+            0
+          ],
+          "facing": 0,
+          "do": [
+            {
+              "clip": "Happy"
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "shot": "medium",
+        "on": 0,
+        "orbit": 30
+      },
+      "duration": 2
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+ "family": "quadruped",
+ "height_m": 0.3,
+ "clip_sets": [
+  "cat",
+  "pawed"
+ ],
+ "signature": [
+  "Sit",
+  "Meow",
+  "Stretch",
+  "Groom",
+  "Pounce",
+  "Scratch",
+  "TailSwish"
+ ],
+ "pattern": "tabby",
+ "fur": 1,
+ "blush": 0.3,
+ "whiskers": true,
+ "colors": {
+  "base": "#E59A4C",
+  "light": "#FFF3DF",
+  "dark": "#B4602A",
+  "eyes": "#6FAE4E",
+  "nose": "#E58A8A"
+ },
+ "shape": {
+  "leg": 0.46,
+  "length": 0.82,
+  "chest_w": 0.175,
+  "chest_h": 0.195,
+  "tuck": 0.1,
+  "belly": 0.96,
+  "rump": 1.02,
+  "stance": 0.62,
+  "limb": 1.08,
+  "leg_r": [
+   0.078,
+   0.06,
+   0.049,
+   0.047
+  ],
+  "knuckle": 0.05,
+  "foot": "paw",
+  "paw": 1.36,
+  "neck_len": 0.2,
+  "neck_angle": 56,
+  "neck_r": [
+   0.14,
+   0.125
+  ],
+  "head": 0.335,
+  "head_fwd": 0.46,
+  "head_up": 0.44,
+  "skull": [
+   0.94,
+   0.8,
+   0.82
+  ],
+  "cheek": 1.05,
+  "muzzle": {
+   "len": 0.26,
+   "drop": 10,
+   "r0": 0.4,
+   "r1": 0.3,
+   "low": 0.32,
+   "line": -0.45,
+   "teeth": 0.35
+  },
+  "eye": {
+   "at": [
+    0.42,
+    -0.68,
+    0.08
+   ],
+   "axis": [
+    0.26,
+    -0.96,
+    0.06
+   ],
+   "size": 0.235,
+   "tall": 1.1,
+   "iris": 0.9,
+   "pupil": 0.62,
+   "slit": 0.62
+  },
+  "ear": {
+   "type": "point",
+   "at": [
+    0.5,
+    0.05,
+    0.56
+   ],
+   "dir": [
+    0.24,
+    0,
+    1.0
+   ],
+   "size": 0.72,
+   "w": 0.36,
+   "thick": 0.052,
+   "face": [
+    0.18,
+    -1,
+    0.05
+   ]
+  },
+  "tail": {
+   "type": "thin",
+   "len": 0.66,
+   "angle": 48,
+   "curl": 42,
+   "r": 0.04
+  },
+  "mane": "none",
+  "nose": "pad"
+ },
+ "breeds": {
+  "tabby": {},
+  "black": {
+   "pattern": "solid",
+   "colors": {
+    "base": "#2C2A32",
+    "light": "#403D48",
+    "dark": "#1C1B20",
+    "eyes": "#E2B93A",
+    "nose": "#3A343C"
+   }
+  },
+  "white": {
+   "pattern": "solid",
+   "colors": {
+    "base": "#FBFAF7",
+    "light": "#FFFFFF",
+    "dark": "#D9D6D0",
+    "eyes": "#5AA7DE"
+   }
+  },
+  "siamese": {
+   "pattern": "points",
+   "colors": {
+    "base": "#F1E4CF",
+    "light": "#FBF4E6",
+    "dark": "#4A3632",
+    "eyes": "#4E9BE0",
+    "nose": "#4A3632"
+   }
+  },
+  "grey": {
+   "pattern": "tabby",
+   "colors": {
+    "base": "#9AA0AA",
+    "light": "#EDEEF0",
+    "dark": "#5E646F"
+   }
+  },
+  "calico": {
+   "pattern": "patches",
+   "colors": {
+    "base": "#FBF7EF",
+    "dark": "#E08A3E",
+    "light": "#FFFFFF"
+   }
+  },
+  "persian": {
+   "pattern": "solid",
+   "colors": {
+    "base": "#EADCC8",
+    "light": "#FFF8EC"
+   },
+   "shape": {
+    "leg": 0.38,
+    "limb": 1.15,
+    "mane": "ruff",
+    "tail": {
+     "type": "bushy",
+     "len": 0.52,
+     "angle": 30,
+     "curl": 40,
+     "r": 0.05
+    }
+   }
+  }
+ }
+}

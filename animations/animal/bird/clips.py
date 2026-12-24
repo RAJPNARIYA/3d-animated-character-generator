@@ -1,0 +1,48 @@
+"""Bird behaviour."""
+from animations.animal.bird.solver import *
+Q = lambda name, dur, **k: clip(name, 'bird', dur, **k)
+def perch(c, t, T, **k):
+    b = S(t, T / max(1, round(T / 2.))); j = lambda a, z: K(t, (a, 0), (a + .08, 1), (a + z, 1), (a + z + .08, 0)); q = dict(bz=.004 * b, pit=1.2 * b, fold=1., hy=24 * j(T * .18, T * .16) - 22 * j(T * .55, T * .18), ht=12 * j(T * .55, T * .18), np=2 * b, tl=3 * b, expr=dict(c.mood, blink=blink(t, T * .15, T * .8))); q.update(k); return q
+@Q('Idle', 4., group='Common')
+def f(c, t): return perch(c, t, 4.)
+@Q('Breathing', 2., group='Common')
+def f(c, t): b = S(t, 2.); return perch(c, t, 2., bz=.008 * b, pit=2 * b, hy=0, ht=0)
+@Q('Blink', 2.4, group='Common')
+def f(c, t): return perch(c, t, 2.4, expr=dict(c.mood, blink=blink(t, .4, 1.4, 1.65)))
+@Q('Perch', 4., group='Common', prop='branch')
+def f(c, t): return perch(c, t, 4., bz=-.035, tl=-12 + 6 * S(t, 2.), pit=-4)
+@Q('LookAround', 4., group='Common')
+def f(c, t): h = K(t, (.3, 0), (.42, 1), (1.3, 1), (1.42, -1), (2.6, -1), (2.72, .4), (3.4, .4), (3.55, 0)); return perch(c, t, 4., hy=46 * h, ht=10 * h, expr=dict(c.mood, blink=blink(t, .3, 1.35, 2.65)))
+@Q('Walk', .8, group='Movement', speed=.36)
+def f(c, t):
+    u = t / .8; w = 2 * math.pi * u; v = .36 * c.stride * .8
+    def ft(p): p %= 1; A = v * .58 / 2; k = (p - .58) / .42; return dict(y=-A + 2 * A * p / .58, z=0) if p < .58 else dict(y=A - 2 * A * ss(k), z=.085 * math.sin(math.pi * k) ** .7, pit=22 * math.sin(math.pi * k))
+    return dict(fold=1., fL=ft(u), fR=ft(u + .5), bz=.008 * math.cos(2 * w), roll=4 * math.sin(w), np=9 * math.cos(2 * w), hp=-9 * math.cos(2 * w), tl=4 * math.cos(2 * w), expr=dict(c.mood))
+@Q('Run', .6, group='Movement', speed=1.0)
+def f(c, t):                                                               # small birds hop
+    a = arc(t, .14, .46); cr = 1 - ss(t / .14) if t < .14 else ss((t - .46) / .14); v = 1.0 * c.stride * .6; A = v * .467 / 2; x = t / .6; g = (x - .7667) % 1; y = -A + 2 * A * (g / .467) if g < .467 else A - 2 * A * ss((g - .467) / .533); F = dict(y=y, z=.0, pit=22 * a); return dict(z=.13 * a, bz=-.035 * cr, pit=6 * cr - 4 * a, fold=1 - .12 * a, flap=20 * a, fL=F, fR=F, tl=12 * a, expr=dict(c.mood))
+def flyq(c, t, T, amp=42., bob=.05): s = S(t, T); return dict(z=.62 + bob * S(t, T, .55), pit=44, np=-30, hp=-12, fold=0., flap=8 + amp * s, tip=26 * S(t, T, -.17), sweep=6 * S(t, T, .25), tuck=1., tl=-4 + 5 * s, expr=dict(c.mood))
+@Q('Fly', .5, group='Flight', speed=2.2)
+def f(c, t): return flyq(c, t, .5)
+@Q('Glide', 4., group='Flight', speed=2.4)
+def f(c, t): q = flyq(c, t, 4., 0, .03); q.update(flap=9 + 3 * S(t, 2.), tip=10 + 3 * S(t, 2., .2), roll=9 * S(t, 4.), hy=6 * S(t, 4.)); return q
+@Q('Flap', 1., group='Flight')
+def f(c, t): s = S(t, .25); return perch(c, t, 1., fold=0., flap=22 + 40 * s, tip=24 * S(t, .25, -.17), pit=-8, bz=.012 * s, tl=8, hy=0, ht=0)
+@Q('TakeOff', 1.6, loop=False, hold=True, group='Flight')
+def f(c, t): cr = pulse(t, .05, .45); k = ss((t - .38) / 1.1); o = K(t, (.18, 0), (.38, 1)); q = flyq(c, t, .4, 52); up = ss((t - .36) / .9); return dict(q, z=q['z'] * up * 1.0 + (0 if t < .36 else 0), bz=-.06 * cr, pit=8 * cr - 14 * pulse(t, .3, .9) + 44 * k, np=-30 * k, hp=-12 * k, fold=1 - o, flap=(20 + 52 * S(t, .32)) * o, tuck=ss((t - .45) / .5))
+@Q('Land', 1.8, loop=False, group='Flight')
+def f(c, t): k = 1 - ss((t - .05) / 1.05); q = flyq(c, t, .32, 46); cr = pulse(t, 1.02, 1.42); cl = ss((t - 1.15) / .4); return dict(q, z=q['z'] * k if t < 1.1 else 0, bz=-.05 * cr, pit=44 * k - 26 * pulse(t, .3, 1.15) + 6 * cr, np=-30 * k + 8 * pulse(t, .3, 1.1), hp=-12 * k, fold=cl, flap=(24 + 44 * S(t, .32)) * (1 - ss((t - .95) / .3)), tuck=1 - ss((t - .35) / .5), tl=22 * pulse(t, .4, 1.3))
+@Q('Peck', 2., group='Common', prop='seeds')
+def f(c, t): p = pulse(t, .2, .55) + pulse(t, .62, .97) + pulse(t, 1.4, 1.75); d = K(t, (.05, 0), (.25, 1), (1., 1), (1.2, .2), (1.45, 1), (1.75, 1), (1.95, 0)); return perch(c, t, 2., pit=34 * d + 12 * p, bz=-.05 * d, np=22 * d + 16 * p, hp=10 * d, tl=10 * d, jw=14 * p, hy=0, ht=0)
+@Q('Eat', 2., group='Common', prop='seeds')
+def f(c, t): p = pulse(t, .2, .55) + pulse(t, .62, .97) + pulse(t, 1.4, 1.75); d = K(t, (.05, 0), (.25, 1), (1., 1), (1.2, .2), (1.45, 1), (1.75, 1), (1.95, 0)); return perch(c, t, 2., pit=34 * d + 12 * p, bz=-.05 * d, np=22 * d + 16 * p, hp=10 * d, tl=10 * d, jw=14 * p, hy=0, ht=0)
+@Q('Drink', 3., loop=False, group='Common', prop='water')
+def f(c, t): d = K(t, (.1, 0), (.6, 1), (1.1, 1), (1.6, 0)); u = K(t, (1.3, 0), (1.8, 1), (2.4, 1), (2.8, 0)); return perch(c, t, 3., pit=42 * d - 10 * u, bz=-.05 * d, np=34 * d - 14 * u, hp=8 * d - 34 * u, jw=6 * d + 8 * u * abs(S(t, .3)), hy=0, ht=0, expr=dict(blink=.7 * u))
+@Q('Chirp', 1.6, group='Voice')
+def f(c, t): b = pulse(t, .15, .35) + pulse(t, .45, .65) + pulse(t, .75, 1.15); return perch(c, t, 1.6, np=-10 * b, hp=-12 * b, jw=22 * b, tl=6 * b, bz=.012 * b, hy=0, ht=5 * S(t, 1.6), expr=dict(c.mood, squint=.3 * b))
+@Q('Preen', 3., loop=False, group='Common')
+def f(c, t): k = K(t, (.1, 0), (.7, 1), (2.3, 1), (2.9, 0)); return perch(c, t, 3., ny=30 * k, hy=46 * k, np=14 * k, hp=(16 + 6 * S(t, .3)) * k, ht=18 * k, liftL=-0 * k, fold=1 - .10 * k, jw=6 * k, expr=dict(blink=.9 * k))
+@Q('Tail', 1.6, group='Common')
+def f(c, t): return perch(c, t, 1.6, tl=18 * S(t, .8), ty=12 * S(t, 1.6), hy=0, ht=0)
+@Q('Sleep', 4., group='Common')
+def f(c, t): b = S(t, 4.); return dict(bz=-.10 + .006 * b, fold=1., np=8, hp=22 + 2 * b, hy=0, pit=-6, tl=-6, expr=dict(blink=1))

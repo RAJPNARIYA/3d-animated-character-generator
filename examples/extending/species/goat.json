@@ -1,0 +1,16 @@
+{
+ "extends": "cow",
+ "height_m": 0.75,
+ "clip_sets": ["hoofed"],
+ "signature": ["Walk", "Trot", "Graze", "Jump"],
+ "pattern": "belly",
+ "horns": true,
+ "colors": {"base": "#B98A5E", "light": "#F4E9D6", "dark": "#5B4030", "mane": "#5B4030", "nose": "#5A4038", "horn": "#8C7A66"},
+ "shape": {
+  "leg": 0.54, "length": 0.78, "chest_w": 0.2, "chest_h": 0.22, "belly": 0.94, "tuck": 0.06,
+  "neck_len": 0.38, "neck_angle": 52, "neck_r": [0.14, 0.11],
+  "muzzle": {"len": 0.85, "drop": 32, "r0": 0.54, "r1": 0.42},
+  "tail": {"type": "tuft", "len": 0.2, "angle": 24, "curl": -10, "r": 0.03, "tuft": 0.8}
+ },
+ "breeds": {"white": {"pattern": "solid", "colors": {"base": "#F3EFE6", "dark": "#C9BFAE"}}}
+}

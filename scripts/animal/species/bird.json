@@ -1,0 +1,217 @@
+{
+ "family": "bird",
+ "height_m": 0.32,
+ "clip_sets": [
+  "bird"
+ ],
+ "signature": [
+  "Fly",
+  "Flap",
+  "TakeOff",
+  "Land",
+  "Perch",
+  "Peck"
+ ],
+ "pattern": "solid",
+ "colors": {
+  "base": "#8A6242",
+  "light": "#F0E2C8",
+  "dark": "#4E3626",
+  "wing": "#6E4C34",
+  "eyes": "#2A1C16",
+  "beak": "#E8A33A",
+  "legs": "#D98A3A",
+  "crest": "#6E4C34"
+ },
+ "shape": {
+  "body": [
+   0.235,
+   0.3,
+   0.255
+  ],
+  "tilt": 24,
+  "head": 0.205,
+  "neck": 0.13,
+  "beak": {
+   "type": "cone",
+   "len": 0.17,
+   "r": 0.062
+  },
+  "leg": 0.2,
+  "wing": {
+   "len": 0.62,
+   "w": 0.27
+  },
+  "tail": {
+   "len": 0.3,
+   "w": 0.13
+  },
+  "eye": 0.3,
+  "crest": 0
+ },
+ "breeds": {
+  "sparrow": {},
+  "parrot": {
+   "height_m": 0.36,
+   "colors": {
+    "base": "#3FA45B",
+    "light": "#F2C73B",
+    "dark": "#2C6E46",
+    "wing": "#2F77C9",
+    "beak": "#3A3640",
+    "legs": "#6B6670",
+    "crest": "#E8503F"
+   },
+   "shape": {
+    "beak": {
+     "type": "hook",
+     "len": 0.15,
+     "r": 0.085
+    },
+    "tail": {
+     "len": 0.55,
+     "w": 0.1
+    },
+    "crest": 0.5
+   }
+  },
+  "eagle": {
+   "height_m": 0.75,
+   "colors": {
+    "base": "#5A3B28",
+    "light": "#F7F4EC",
+    "dark": "#33211A",
+    "wing": "#4A3022",
+    "beak": "#F0B530",
+    "legs": "#F0B530",
+    "eyes": "#D9992A",
+    "crest": "#F7F4EC"
+   },
+   "shape": {
+    "beak": {
+     "type": "hook",
+     "len": 0.2,
+     "r": 0.08
+    },
+    "wing": {
+     "len": 0.95,
+     "w": 0.34
+    },
+    "tail": {
+     "len": 0.36,
+     "w": 0.16
+    }
+   },
+   "pattern": "hood"
+  },
+  "owl": {
+   "height_m": 0.4,
+   "colors": {
+    "base": "#9A7350",
+    "light": "#F3E6CE",
+    "dark": "#5E4430",
+    "wing": "#7C5A3E",
+    "eyes": "#E8A82E",
+    "beak": "#D9A441"
+   },
+   "shape": {
+    "body": [
+     0.26,
+     0.27,
+     0.3
+    ],
+    "tilt": 8,
+    "head": 0.265,
+    "neck": 0.1,
+    "beak": {
+     "type": "hook",
+     "len": 0.09,
+     "r": 0.055
+    },
+    "eye": 0.4,
+    "crest": 0.9
+   },
+   "pattern": "disc"
+  },
+  "crow": {
+   "height_m": 0.45,
+   "colors": {
+    "base": "#2B2B36",
+    "light": "#3C3C4A",
+    "dark": "#17171E",
+    "wing": "#20202A",
+    "beak": "#1E1E26",
+    "legs": "#2A2A32",
+    "eyes": "#3A2A20"
+   },
+   "shape": {
+    "beak": {
+     "type": "cone",
+     "len": 0.24,
+     "r": 0.06
+    }
+   }
+  },
+  "pigeon": {
+   "colors": {
+    "base": "#8D97A8",
+    "light": "#C9D0DC",
+    "dark": "#4E5768",
+    "wing": "#A9B2C1",
+    "beak": "#5A5460",
+    "legs": "#E2707A",
+    "eyes": "#E07A2A"
+   }
+  },
+  "chick": {
+   "height_m": 0.14,
+   "colors": {
+    "base": "#F8D24A",
+    "light": "#FBE58A",
+    "dark": "#D9A92E",
+    "wing": "#F2C437"
+   },
+   "shape": {
+    "head": 0.25,
+    "wing": {
+     "len": 0.34,
+     "w": 0.18
+    },
+    "tail": {
+     "len": 0.12,
+     "w": 0.1
+    },
+    "beak": {
+     "type": "cone",
+     "len": 0.11,
+     "r": 0.055
+    }
+   }
+  },
+  "duck": {
+   "height_m": 0.4,
+   "colors": {
+    "base": "#F7F5EE",
+    "light": "#FFFFFF",
+    "dark": "#D8D4C8",
+    "wing": "#ECE8DC",
+    "beak": "#F29A2E",
+    "legs": "#F29A2E"
+   },
+   "shape": {
+    "body": [
+     0.24,
+     0.34,
+     0.235
+    ],
+    "tilt": 8,
+    "neck": 0.22,
+    "beak": {
+     "type": "flat",
+     "len": 0.2,
+     "r": 0.075
+    }
+   }
+  }
+ }
+}

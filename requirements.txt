@@ -1,0 +1,5 @@
+bpy>=5.0
+moderngl
+numpy
+opencv-python-headless
+pillow

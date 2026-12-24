@@ -1,0 +1,15 @@
+{
+ "extends": "tiger",
+ "height_m": 0.75,
+ "clip_sets": [
+  "bigcat",
+  "pawed"
+ ],
+ "pattern": "spots",
+ "colors": {
+  "base": "#E2B05A",
+  "light": "#FFF6E2",
+  "dark": "#33261F"
+ },
+ "breeds": {}
+}

@@ -1,0 +1,353 @@
+{
+ "family": "quadruped",
+ "height_m": 0.55,
+ "clip_sets": [
+  "dog",
+  "canine",
+  "pawed"
+ ],
+ "signature": [
+  "Sit",
+  "Bark",
+  "TailWag",
+  "Sniff",
+  "PlayBow",
+  "Scratch",
+  "Fetch"
+ ],
+ "pattern": "belly",
+ "fur": 1,
+ "blush": 0.35,
+ "colors": {
+  "base": "#D99A4E",
+  "light": "#FBEBD0",
+  "dark": "#7A4A28",
+  "eyes": "#5A3218",
+  "nose": "#2A2226",
+  "collar": "#D9443F"
+ },
+ "shape": {
+  "leg": 0.52,
+  "length": 0.8,
+  "chest_w": 0.195,
+  "chest_h": 0.225,
+  "tuck": 0.18,
+  "belly": 0.86,
+  "rump": 0.96,
+  "stance": 0.64,
+  "limb": 1.1,
+  "leg_r": [
+   0.086,
+   0.066,
+   0.052,
+   0.05
+  ],
+  "knuckle": 0.055,
+  "foot": "paw",
+  "paw": 1.42,
+  "neck_len": 0.3,
+  "neck_angle": 52,
+  "neck_r": [
+   0.155,
+   0.135
+  ],
+  "head": 0.325,
+  "head_fwd": 0.4,
+  "head_up": 0.42,
+  "skull": [
+   0.86,
+   0.84,
+   0.82
+  ],
+  "cheek": 1.0,
+  "muzzle": {
+   "len": 0.72,
+   "drop": 10,
+   "r0": 0.48,
+   "r1": 0.38,
+   "low": 0.28,
+   "line": -0.42,
+   "teeth": 0.42
+  },
+  "eye": {
+   "at": [
+    0.4,
+    -0.72,
+    0.16
+   ],
+   "axis": [
+    0.28,
+    -0.95,
+    0.1
+   ],
+   "size": 0.215,
+   "tall": 1.14,
+   "iris": 0.84,
+   "pupil": 0.66
+  },
+  "ear": {
+   "type": "flop",
+   "at": [
+    0.62,
+    0.1,
+    0.55
+   ],
+   "dir": [
+    0.34,
+    -0.02,
+    0.02
+   ],
+   "drop": [
+    0.1,
+    -0.12,
+    -0.72
+   ],
+   "size": 0.6,
+   "w": 0.34
+  },
+  "tail": {
+   "type": "fur",
+   "len": 0.46,
+   "angle": 38,
+   "curl": 34,
+   "r": 0.044
+  },
+  "mane": "none",
+  "nose": "pad"
+ },
+ "breeds": {
+  "labrador": {
+   "colors": {
+    "base": "#E3B871",
+    "light": "#F8E6C2"
+   },
+   "ear_dark": 0.3
+  },
+  "golden_retriever": {
+   "colors": {
+    "base": "#D9923F",
+    "light": "#F6D9A2"
+   },
+   "shape": {
+    "tail": {
+     "type": "bushy",
+     "len": 0.5,
+     "angle": 22,
+     "curl": 30,
+     "r": 0.046
+    },
+    "mane": "ruff"
+   },
+   "ear_dark": 0.4
+  },
+  "german_shepherd": {
+   "height_m": 0.63,
+   "pattern": "saddle",
+   "blush": 0,
+   "colors": {
+    "base": "#C58A4C",
+    "light": "#E2B478",
+    "dark": "#2B2528"
+   },
+   "shape": {
+    "leg": 0.54,
+    "length": 0.88,
+    "neck_angle": 48,
+    "muzzle": {
+     "len": 0.9,
+     "drop": 12,
+     "r0": 0.52,
+     "r1": 0.4
+    },
+    "ear": {
+     "type": "point",
+     "at": [
+      0.44,
+      0.1,
+      0.62
+     ],
+     "dir": [
+      0.16,
+      -0.02,
+      1.0
+     ],
+     "size": 0.92,
+     "w": 0.32,
+     "thick": 0.055,
+     "face": [
+      0.18,
+      -1,
+      0.05
+     ]
+    },
+    "tail": {
+     "type": "bushy",
+     "len": 0.56,
+     "angle": -28,
+     "curl": 30,
+     "r": 0.042
+    }
+   },
+   "ear_dark": 0
+  },
+  "husky": {
+   "pattern": "husky",
+   "blush": 0,
+   "colors": {
+    "base": "#6E7684",
+    "light": "#FFFFFF",
+    "dark": "#3A404C",
+    "eyes": "#4FA0DC"
+   },
+   "shape": {
+    "muzzle": {
+     "len": 0.8,
+     "drop": 10,
+     "r0": 0.46,
+     "r1": 0.34
+    },
+    "ear": {
+     "type": "point",
+     "at": [
+      0.44,
+      0.1,
+      0.62
+     ],
+     "dir": [
+      0.12,
+      0,
+      1.0
+     ],
+     "size": 0.72,
+     "w": 0.3,
+     "thick": 0.055,
+     "face": [
+      0.15,
+      -1,
+      0.05
+     ]
+    },
+    "tail": {
+     "type": "bushy",
+     "len": 0.5,
+     "angle": 62,
+     "curl": 95,
+     "r": 0.044
+    },
+    "mane": "ruff"
+   },
+   "ear_dark": 0.8
+  },
+  "pug": {
+   "height_m": 0.32,
+   "pattern": "mask",
+   "colors": {
+    "base": "#E2BE8A",
+    "dark": "#2E262A",
+    "light": "#F2DDB6"
+   },
+   "shape": {
+    "leg": 0.36,
+    "length": 0.66,
+    "chest_w": 0.215,
+    "head": 0.32,
+    "muzzle": {
+     "len": 0.32,
+     "drop": 8,
+     "r0": 0.5,
+     "r1": 0.44,
+     "teeth": 0
+    },
+    "ear": {
+     "type": "flop",
+     "at": [
+      0.62,
+      -0.05,
+      0.55
+     ],
+     "dir": [
+      0.22,
+      -0.08,
+      0.0
+     ],
+     "drop": [
+      0.04,
+      -0.14,
+      -0.36
+     ],
+     "size": 0.4,
+     "w": 0.24
+    },
+    "tail": {
+     "type": "fur",
+     "len": 0.3,
+     "angle": 75,
+     "curl": 130,
+     "r": 0.04
+    }
+   },
+   "ear_dark": 0
+  },
+  "beagle": {
+   "height_m": 0.4,
+   "pattern": "saddle",
+   "colors": {
+    "base": "#C47B3C",
+    "light": "#FFF8EC",
+    "dark": "#33282A"
+   },
+   "shape": {
+    "leg": 0.42
+   },
+   "ear_dark": 0
+  },
+  "dalmatian": {
+   "pattern": "spots",
+   "colors": {
+    "base": "#FBFAF6",
+    "light": "#FFFFFF",
+    "dark": "#26222A"
+   },
+   "ear_dark": 0.9
+  },
+  "indie": {
+   "colors": {
+    "base": "#C98A4A",
+    "light": "#F4DDB4"
+   },
+   "shape": {
+    "limb": 0.92,
+    "ear": {
+     "type": "point",
+     "at": [
+      0.46,
+      0.1,
+      0.6
+     ],
+     "dir": [
+      0.3,
+      -0.02,
+      0.92
+     ],
+     "size": 0.72,
+     "w": 0.28,
+     "thick": 0.055,
+     "face": [
+      0.2,
+      -1,
+      0.05
+     ]
+    },
+    "tail": {
+     "type": "fur",
+     "len": 0.46,
+     "angle": 55,
+     "curl": 70,
+     "r": 0.038
+    }
+   },
+   "ear_dark": 0.3
+  }
+ },
+ "ear_dark": 0.55
+}

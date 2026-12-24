@@ -1,0 +1,119 @@
+{
+ "extends": "cat",
+ "height_m": 1.1,
+ "clip_sets": [
+  "lion",
+  "bigcat",
+  "pawed"
+ ],
+ "signature": [
+  "Roar",
+  "Stalk",
+  "Pounce",
+  "Rest",
+  "Hunt",
+  "Sit"
+ ],
+ "pattern": "belly",
+ "blush": 0,
+ "whiskers": false,
+ "colors": {
+  "base": "#D9A050",
+  "light": "#F8E6C0",
+  "dark": "#6E3E20",
+  "mane": "#8E4E22",
+  "eyes": "#C98A24",
+  "nose": "#6A3E36"
+ },
+ "shape": {
+  "leg": 0.5,
+  "length": 0.92,
+  "chest_w": 0.205,
+  "chest_h": 0.22,
+  "limb": 1.12,
+  "neck_len": 0.26,
+  "neck_angle": 46,
+  "neck_r": [
+   0.165,
+   0.15
+  ],
+  "head": 0.3,
+  "skull": [
+   0.88,
+   0.84,
+   0.8
+  ],
+  "muzzle": {
+   "len": 0.52,
+   "drop": 12,
+   "r0": 0.52,
+   "r1": 0.44,
+   "low": 0.3,
+   "line": -0.4,
+   "teeth": 0.55
+  },
+  "eye": {
+   "at": [
+    0.4,
+    -0.72,
+    0.14
+   ],
+   "axis": [
+    0.24,
+    -0.96,
+    0.08
+   ],
+   "size": 0.185,
+   "tall": 1.05,
+   "iris": 0.82,
+   "pupil": 0.6,
+   "slit": 1.0
+  },
+  "ear": {
+   "type": "round",
+   "at": [
+    0.6,
+    0.05,
+    0.6
+   ],
+   "dir": [
+    0.28,
+    0,
+    0.42
+   ],
+   "size": 0.5,
+   "w": 0.3,
+   "thick": 0.075,
+   "face": [
+    0.22,
+    -1,
+    0.05
+   ]
+  },
+  "tail": {
+   "type": "tuft",
+   "len": 0.78,
+   "angle": -38,
+   "curl": 62,
+   "r": 0.03
+  },
+  "mane": "lion"
+ },
+ "breeds": {
+  "male": {},
+  "lioness": {
+   "shape": {
+    "mane": "none",
+    "limb": 1.02
+   }
+  },
+  "white": {
+   "colors": {
+    "base": "#F0E4CE",
+    "mane": "#E3CDA4",
+    "light": "#FFFFFF",
+    "dark": "#C8AE84"
+   }
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+  "kind": "animal",
+  "name": "Bruno",
+  "species": "dog",
+  "breed": "german_shepherd",
+  "gender": "male",
+  "age": "adult",
+  "height_cm": null,
+  "colors": {},
+  "pattern": null,
+  "proportions": {},
+  "personality": "playful",
+  "environment": "grassland",
+  "reference_images": [],
+  "animations": {
+    "package": "standard",
+    "add": [],
+    "remove": []
+  }
+}

@@ -1,0 +1,14 @@
+{
+ "label": "Studio",
+ "sky": [
+  "#CFE6F2",
+  "#CFE6F2"
+ ],
+ "ground": [
+  "#C6E0EE",
+  "#C6E0EE"
+ ],
+ "grass": 0,
+ "props": [],
+ "scatter": []
+}

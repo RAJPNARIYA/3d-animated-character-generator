@@ -1,0 +1,22 @@
+{
+ "label": "Indoor",
+ "sky": [
+  "#F3E3CF",
+  "#FFF6E8"
+ ],
+ "ground": [
+  "#C08A55",
+  "#C99763"
+ ],
+ "grass": 0,
+ "planks": 1,
+ "props": [
+  {
+   "t": "room",
+   "x": 0,
+   "y": 0,
+   "s": 1
+  }
+ ],
+ "scatter": []
+}

@@ -1,0 +1,23 @@
+{
+ "extends": "horse",
+ "height_m": 1.35,
+ "pattern": "zebra",
+ "colors": {
+  "base": "#F7F3EC",
+  "dark": "#26222A",
+  "mane": "#26222A",
+  "nose": "#26222A"
+ },
+ "shape": {
+  "leg": 0.54,
+  "mane": "crest",
+  "tail": {
+   "type": "tuft",
+   "len": 0.48,
+   "angle": -70,
+   "curl": -10,
+   "r": 0.026
+  }
+ },
+ "breeds": {}
+}

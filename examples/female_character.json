@@ -1,0 +1,26 @@
+{
+  "kind": "human",
+  "name": "Meera",
+  "gender": "female",
+  "age": "adult",
+  "role": "traditional",
+  "outfit": {
+    "accessories": [
+      "earrings",
+      "bindi",
+      "watch"
+    ],
+    "pattern": "floral",
+    "pattern_color": "mustard"
+  },
+  "hair": {
+    "color": "dark_brown"
+  },
+  "face": {
+    "shape": "heart"
+  },
+  "personality": "confident",
+  "animations": {
+    "package": "standard"
+  }
+}

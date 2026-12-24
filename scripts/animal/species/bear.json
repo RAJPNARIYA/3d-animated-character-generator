@@ -1,0 +1,83 @@
+{
+ "extends": "lion",
+ "height_m": 1.15,
+ "clip_sets": [
+  "bear",
+  "pawed"
+ ],
+ "signature": [
+  "Roar",
+  "Sniff",
+  "Sit",
+  "Scratch"
+ ],
+ "pattern": "solid",
+ "colors": {
+  "base": "#7A4E32",
+  "light": "#C99A6C",
+  "dark": "#4A2E1E",
+  "eyes": "#3A2218",
+  "nose": "#241C1E"
+ },
+ "shape": {
+  "leg": 0.4,
+  "length": 0.84,
+  "chest_w": 0.255,
+  "chest_h": 0.265,
+  "limb": 1.4,
+  "rump": 1.06,
+  "neck_len": 0.2,
+  "neck_angle": 34,
+  "neck_r": [
+   0.2,
+   0.175
+  ],
+  "head": 0.31,
+  "mane": "none",
+  "ear": {
+   "type": "round",
+   "at": [
+    0.62,
+    0.08,
+    0.62
+   ],
+   "dir": [
+    0.28,
+    0,
+    0.4
+   ],
+   "size": 0.46,
+   "w": 0.3,
+   "thick": 0.08,
+   "face": [
+    0.2,
+    -1,
+    0.05
+   ]
+  },
+  "tail": {
+   "type": "stub",
+   "len": 0.12,
+   "angle": -20,
+   "curl": 0,
+   "r": 0.055
+  }
+ },
+ "breeds": {
+  "brown": {},
+  "polar": {
+   "colors": {
+    "base": "#F4F1EA",
+    "light": "#FFFFFF",
+    "dark": "#D8D2C6"
+   }
+  },
+  "black": {
+   "colors": {
+    "base": "#2C2830",
+    "light": "#B08A62",
+    "dark": "#1A181C"
+   }
+  }
+ }
+}

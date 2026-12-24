@@ -1,0 +1,145 @@
+{
+ "family": "quadruped",
+ "height_m": 2.6,
+ "clip_sets": [
+  "elephant",
+  "hoofed"
+ ],
+ "signature": [
+  "TrunkWave",
+  "EarFlap",
+  "DrinkTrunk",
+  "TrunkPickup",
+  "Trumpet"
+ ],
+ "pattern": "solid",
+ "fur": 0.35,
+ "tusks": true,
+ "colors": {
+  "base": "#8E97A6",
+  "light": "#B9BFCA",
+  "dark": "#5F6775",
+  "eyes": "#4A3020",
+  "nose": "#6E7584",
+  "ear_in": "#D9A9A8"
+ },
+ "shape": {
+  "leg": 0.44,
+  "length": 0.78,
+  "chest_w": 0.29,
+  "chest_h": 0.31,
+  "tuck": -0.02,
+  "belly": 1.05,
+  "rump": 1.0,
+  "stance": 0.6,
+  "limb": 1.55,
+  "leg_r": [
+   0.1,
+   0.088,
+   0.08,
+   0.08
+  ],
+  "knuckle": 0.05,
+  "foot": "pad",
+  "neck_len": 0.22,
+  "neck_angle": 30,
+  "neck_r": [
+   0.22,
+   0.205
+  ],
+  "head": 0.315,
+  "head_fwd": 0.52,
+  "head_up": 0.42,
+  "skull": [
+   0.84,
+   0.8,
+   0.94
+  ],
+  "cheek": 0.95,
+  "jaw": false,
+  "muzzle": {
+   "len": 0.3,
+   "drop": 60,
+   "r0": 0.5,
+   "r1": 0.36,
+   "low": 0.45,
+   "line": 0
+  },
+  "eye": {
+   "at": [
+    0.58,
+    -0.52,
+    0.1
+   ],
+   "axis": [
+    0.58,
+    -0.81,
+    0.05
+   ],
+   "size": 0.15,
+   "tall": 1.1,
+   "iris": 0.86,
+   "pupil": 0.64
+  },
+  "ear": {
+   "type": "fan",
+   "at": [
+    0.7,
+    0.18,
+    0.25
+   ],
+   "dir": [
+    1.0,
+    0.2,
+    0
+   ],
+   "size": 1.05,
+   "w": 0.5,
+   "thick": 0.085,
+   "face": [
+    -0.35,
+    -1,
+    0
+   ]
+  },
+  "tail": {
+   "type": "tuft",
+   "len": 0.52,
+   "angle": -12,
+   "curl": -66,
+   "r": 0.036
+  },
+  "trunk": {
+   "len": 0.8,
+   "r0": 0.115,
+   "r1": 0.048
+  },
+  "mane": "none",
+  "nose": "none",
+  "brows": true
+ },
+ "breeds": {
+  "african": {},
+  "asian": {
+   "shape": {
+    "ear": {
+     "size": 0.74
+    }
+   },
+   "colors": {
+    "base": "#8A8784"
+   }
+  },
+  "baby_pink": {
+   "colors": {
+    "base": "#C9A9B4",
+    "light": "#E8CDD4"
+   }
+  }
+ },
+ "exclude": [
+  "Jump",
+  "Trot",
+  "Tail"
+ ]
+}

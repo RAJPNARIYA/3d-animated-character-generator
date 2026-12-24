@@ -1,0 +1,15 @@
+{
+  "name": "Dadaji",
+  "gender": "male",
+  "age": "elderly",
+  "role": "traditional",
+  "hair": {
+    "style": "balding",
+    "color": "white"
+  },
+  "beard": "full_beard",
+  "kind": "human",
+  "animations": {
+    "package": "static"
+  }
+}

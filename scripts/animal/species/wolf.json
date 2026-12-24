@@ -1,0 +1,81 @@
+{
+ "extends": "dog",
+ "height_m": 0.8,
+ "clip_sets": [
+  "canine",
+  "pawed"
+ ],
+ "signature": [
+  "Howl",
+  "Growl",
+  "Stalk",
+  "Sniff"
+ ],
+ "pattern": "husky",
+ "blush": 0,
+ "colors": {
+  "base": "#7D8088",
+  "light": "#E9E6E0",
+  "dark": "#4A4C55",
+  "eyes": "#D9A02E"
+ },
+ "shape": {
+  "leg": 0.56,
+  "length": 0.88,
+  "neck_angle": 42,
+  "muzzle": {
+   "len": 1.0,
+   "drop": 12,
+   "r0": 0.46,
+   "r1": 0.32,
+   "teeth": 0.6
+  },
+  "ear": {
+   "type": "point",
+   "at": [
+    0.44,
+    0.1,
+    0.62
+   ],
+   "dir": [
+    0.18,
+    0,
+    1.0
+   ],
+   "size": 0.72,
+   "w": 0.3,
+   "thick": 0.055,
+   "face": [
+    0.18,
+    -1,
+    0.05
+   ]
+  },
+  "tail": {
+   "type": "bushy",
+   "len": 0.56,
+   "angle": -35,
+   "curl": 22,
+   "r": 0.05
+  },
+  "mane": "ruff"
+ },
+ "breeds": {
+  "grey": {},
+  "arctic": {
+   "colors": {
+    "base": "#F2F1EE",
+    "light": "#FFFFFF",
+    "dark": "#CFCFD4"
+   }
+  },
+  "black": {
+   "colors": {
+    "base": "#34343C",
+    "light": "#6E6E78",
+    "dark": "#1E1E24"
+   }
+  }
+ },
+ "ear_dark": 0.3
+}
