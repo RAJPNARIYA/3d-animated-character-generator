@@ -4,12 +4,28 @@ Cartoon-style 3D humans and animals with a skeleton, face, gestures, an interact
 
 ## Install
 
-**In Claude:** upload the `.skill` file where you manage your skills (it is a ZIP), if your plan or organisation allows it. Then ask, for example: *"Generate a 21-year-old male college student named Aarav with 10 gestures."*
+**Claude app**
 
-**On your own computer:** unzip it, then
+1. Download [`3d-animated-character-generator.zip`](https://github.com/RAJPNARIYA/3d-animated-character-generator/raw/main/3d-animated-character-generator.zip). Do not unzip it.
+2. In Claude, open your skills settings and upload that ZIP.
+3. Make sure code execution is on, with network access to install Python packages.
+
+Use the ZIP linked above, not GitHub's **Code > Download ZIP**. That one names its folder `3d-animated-character-generator-main`, which does not match the skill's name. If you already have it, rename the folder to `3d-animated-character-generator` and zip it again before uploading.
+
+**Claude Code**
+
+```bash
+git clone https://github.com/RAJPNARIYA/3d-animated-character-generator.git ~/.claude/skills/3d-animated-character-generator
+```
+
+**Without Claude**
+
+Clone or unzip the repository, then:
+
 ```bash
 pip install -r requirements.txt        # needs a Python version that bpy supports (tested with 3.13)
 ```
+
 Films also need `ffmpeg`.
 
 ## Use
@@ -43,16 +59,6 @@ A character folder holds the model (`<id>.glb`), `config.json`, `rig.json`, the 
 ## More
 
 Settings: `references/options.md`. Gestures: `references/animations.md`. Films: `references/storyboard.md`. Adding species, breeds, clothes and gestures: `references/extending.md`. Limits: `references/limitations.md`. Test results: `tests/RESULTS.md`.
-
-## Install as a Claude skill
-
-**Claude Code:**
-
-```bash
-git clone https://github.com/RAJPNARIYA/3d-animated-character-generator.git ~/.claude/skills/3d-animated-character-generator
-```
-
-**Claude app:** download this repository as a ZIP, and upload it as a skill in your settings.
 
 ## License
 
