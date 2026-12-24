@@ -53,3 +53,7 @@ git clone https://github.com/RAJPNARIYA/3d-animated-character-generator.git ~/.c
 ```
 
 **Claude app:** download this repository as a ZIP, and upload it as a skill in your settings.
+
+## License
+
+MIT License, Copyright (c) 2026 RAJPNARIYA. See [`LICENSE`](LICENSE).
